@@ -1,3 +1,5 @@
+Last updated: 2026-12-14
+
 # مكتبة stac_validator للغة APL
 
 مكتبة stac_validator للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `stac_validator`.
